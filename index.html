@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Night Show</title>
+   <link rel="stylesheet" href="css/style.css"/>    
+   <link rel="stylesheet" href="css/all.css">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+   <!--(header)   ---- sec1(main) --- sec2,3,4,5,6,7,8,9(section) ---- lastsec(footer) ---- sidebar(aside)--- navegation links(nav)-- news(article)---imges(figure)---imgestitle(figcaption)-->
+
+   <header>
+      <nav class="navbar navbar-expand-lg navbar-light px-1 fixed-top" style="background-color:#ECECEC">
+         <div class="container-fluid">
+            <img src="Images/cinema-logo-design-templates-vector-Graphics-25185506-1-1-580x386.png" width="70" height="60"   alt="company Logo">
+            <a class="navbar-brand fs-3 border-end border-secondary pe-3 border-2" href="" style="color:black;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: 700; margin-left: 10px;">Night Show</a>
+            <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar" style="margin-left: 10px;" >
+               <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynavbar" style="margin-left: 10px; font-size:17px; font-weight: 700;" >
+               <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                     <a class="nav-link"  data-bs-toggle="pill"  href="">Home</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" data-bs-toggle="pill" href="">About Us</a>
+                  </li>
+                  <li class="nav-item dropdown ">
+                     <a class="nav-link dropdown-toggle" role="button" id="navbarDropdown" data-bs-toggle="dropdown" href="" >Menu</a>
+                     <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li>
+                           <a class="dropdown-item " href="">News</a>
+                        </li>
+                        <li>
+                           <a class="dropdown-item" href="">Cinema Shows</a>
+                        </li>
+                        <li>
+                           <hr class="dropdown-divider">
+                        </li>
+                        <li>
+                           <a class="dropdown-item" href="">Movies</a>
+                        </li>
+                        <li>
+                           <a class="dropdown-item" href="">Series</a>
+                        </li>
+                        <li>
+                           <a class="dropdown-item" href="">TV-shows</a>
+                        </li>
+                        <li>
+                           <a class="dropdown-item" href="">Awards & Events</a>
+                        </li>
+                     </ul>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" data-bs-toggle="pill" href="">Trending</a>
+                  </li>
+               </ul>
+               <form class="d-flex" >
+                  <input class="form-control me-2" style="font-size:18px;" type="search" placeholder="Search" aria-label="Search">
+                  <button class="btn btn-primary me-2" style="font-size:18px;" type="submit">Search</button>
+                  <button class="btn btn-outline-dark" style="font-size:18px;" data-bs-toggle="modal" data-bs-target="#loginModal" type="button">Login</button>
+               </form>
+            </div><!-- collapse -->
+         </div><!-- container -->
+      </nav><!-- navbar -->
+      <div class="modal fade" id="loginModal" tabindex="-1"  aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered ">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <h4 class="modal-title">Login</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+               </div><!-- modal-header -->
+               <div class="modal-body">
+                  <div class="mb-3">
+                     <label for="exampleInputEmail1" class="form-label">Email address</label>
+                     <input type="email" class="form-control" id="exampleInputEmail1" placeholder="Enter your email">
+                  </div><!-- mb-3 -->
+                  <div class="mb-3">
+                     <label for="exampleInputPassword1" class="form-label">Password</label>
+                     <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Enter your password **">
+                  </div><!-- mb-3 -->
+                  <div class="form-check mb-3">
+                     <input class="form-check-input" type="checkbox" id="rememberMe">
+                     <label class="form-check-label" for="rememberMe">Remember me</label>
+                  </div>
+                  <div class="modal-footer">
+                     <button type="button" class="btn btn-primary w-100" data-bs-dismiss="modal">Login</button>
+                  </div><!-- modal-footer -->
+               </div><!-- modal-body -->
+            </div><!-- modal -->
+         </div><!-- container -->
+      </div><!-- modal -->
+   </header><!-- header -->
+   
+   <main>
+      <div id="demo" class="carousel slide pointer-event" data-bs-ride="carousel" style=" height:100vh ;">
+
+         <!-- Indicators/dots -->
+         <div class="carousel-indicators">
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="0" aria-label="slide 1" class="active"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="1" aria-label="slide 2"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="2" aria-label="slide 3"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="3" aria-label="slide 4"></button>
+         </div><!-- carousel-indicators -->
+      
+         <!-- The slideshow/carousel -->
+         <div class="carousel-inner h-100">
+            <div class="carousel-item h-100 active">
+               <img src="Images/096dfd56d20031849a99924e6dd8862d.jpg" alt="Los Angeles" class="d-block" style="width:100%; height: 100vh; ">
+               <div class="carousel-caption d-block ">
+                  <div class="overlay w-100 max-auto rounded p-3 border border-light" style="background-color: rgba(43, 43, 43, 0.6); width: 20px;">
+                     <h3 class="fs-4 fs-md-3" style="font-family: 'Times New Roman', Times, serif;">Movies</h3>
+                     <p class="fs-6 fs-md-5" style="font-family:serif">We had an amazing time watching these movies ! Full of action, drama & unforgettable moments.</p>
+                     <button class="btn btn-getstated btn-outline-light me-auto text-light">Get Started</button>
+                  </div><!-- overlay -->
+               </div><!-- carousel-caption -->
+            </div><!-- carousel-item -->
+            <div class="carousel-item h-100 ">
+               <img src="Images/ad324a23d749c42db9cc82ec076c77d9.jpg" alt="Los Angeles" class="d-block" style="width:100%; height: 100vh; ">
+               <div class="carousel-caption d-block">
+                  <div class="overlay w-100 max-auto rounded p-3 border border-light" style="background-color: rgba(43, 43, 43, 0.6);">
+                     <h3 class="fs-4 fs-md-3" style="font-family: 'Times New Roman', Times, serif;">Series</h3>
+                     <p class="fs-6 fs-md-5" style="font-family:serif">Binge-watching at its best ! Episodes that keep you hooked from start to finish.</p>
+                     <button class="btn btn-getstated btn-outline-light me-auto text-light">Get Started</button>
+                  </div><!-- overlay -->
+               </div><!-- carousel-caption -->
+            </div><!-- carousel-item -->
+            <div class="carousel-item h-100 ">
+               <img src="Images/TV-shows.webp" alt="Los Angeles" class="d-block" style="width:100%; height: 100vh; ">
+               <div class="carousel-caption d-block">
+                  <div class="overlay w-100 max-auto rounded p-3 border border-light" style="background-color: rgba(43, 43, 43, 0.6);">
+                     <h3 class="fs-4 fs-md-3" style="font-family: 'Times New Roman', Times, serif;">TV-shows</h3>
+                     <p class="fs-6 fs-md-5" style="font-family:serif">Fun, entertaining & perfect for every mood ! You'll never run out of things to watch.</p>
+                     <button class="btn btn-getstated btn-outline-light me-auto text-light">Get Started</button>
+                  </div><!-- overlay -->
+               </div><!-- carousel-caption -->
+            </div><!-- carousel-item -->
+            <div class="carousel-item h-100 ">
+               <img src="Images/90d73f62dd0a795c07d796c4a36bb3dd.jpg" alt="Los Angeles" class="d-block" style="width:100%; height: 100vh; ">
+               <div class="carousel-caption d-block">
+                  <div class="overlay w-100 max-auto rounded p-3 border border-light" style="background-color: rgba(43, 43, 43, 0.6);">
+                     <h3 class="fs-4 fs-md-3" style="font-family: 'Times New Roman', Times, serif;">Awards & Events</h3>
+                     <p class="fs-6 fs-md-5" style="font-family:serif">The biggest stars, the biggest wins ! Celebrate the best achievements in film & television.</p>
+                     <button class="btn btn-getstated btn-outline-light me-auto text-light">Get Started</button>
+                  </div><!-- overlay -->
+               </div><!-- carousel-caption -->
+            </div><!-- carousel-item -->
+         </div><!-- carousel-inner -->
+         
+            <!-- Left and right controls/icons -->
+         <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+         </button>
+         <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+         </button>
+
+
+         <div class=" me-2 gap-4 social-icons opacity-60">
+            <a href="https://www.facebook.com/" class="text-primary"><i class="fab fa-facebook fa-2x"></i></a>
+            <a href="htttps://www.instagram.com/" class="text-primary"><i class="fab fa-instagram fa-2x"></i></a>
+            <a href="https://twitter.com/" class="text-primary"><i class="fab fa-twitter fa-2x"></i></a>
+            <a href="https://www.tiktok.com/" class="text-primary"><i class="fab fa-tiktok fa-2x"></i></a>
+            <a href="https://www.whatsapp.com/" class="text-primary"><i class="fab fa-whatsapp fa-2x"></i></a>
+         </div><!-- social-icons -->
+      </div><!-- carousel -->
+   </main><!-- main -->
+
+   <section class="section1">
+      <div class="container-fluid  p-4" style="background: linear-gradient(to bottom, #d9d9d9, #919191);">
+         <h3 class="fs-4.5 fw-bold text-capitalize" style="font-family: 'Times New Roman', Times, serif;   color: #333 ;">Welcome to Night Show</h3>
+         <p class="fs-5.5  text-light text-capitalize fw-bold" style="font-family: 'Times New Roman', Times, serif;">Step into a world of entertainment where stories come alive! At Night Show, we bring you the latest movies, trending series, top TV-shows, and seamless cinema reservations — all in one place.
+         Discover, explore, and book your next perfect show with ease. Sit back, relax, and enjoy your night with unlimited entertainment.</p>
+         <button class="btn btn-outline-dark me-auto text-light text-capitalize fw-bold fs-6">Learn More</button>
+      </div> <!-- container -->
+      <hr>
+      <div class="container-fluid  p-5" style="background: linear-gradient(to bottom, #d9d9d9, #b3b3b3); font-style: italic; color: #333">
+         <h3 class="fs-2 fw-bold text-capitalize text-center"style="font-family: 'Times New Roman', Times, serif;">The Most Popular Entertainment Choices On Night Show</h3>
+      </div><!-- container -->
+      <div class="container-fluid mt-3 p-0">
+         <div class="accordion custom-acc" id="accordionExample">
+            <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingOne">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#one">
+                        Now Showing in Cinemas.
+                     </button>
+                  </h2>
+                  <div id="one" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                     <div class="accordion-body">
+                        Experience the most exciting movies currently playing in theaters. Discover action-packed blockbusters, emotional dramas, thrilling adventures, and family-friendly films — all available now on the big screen. Stay updated with showtimes and book your next cinematic experience with ease.
+                     </div><!-- accordion-body -->
+                  </div><!-- accordion-collapse -->
+            </div><!-- accordion-item -->
+            <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingTwo">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#two">
+                        Trending Series.
+                     </button>
+                  </h2>
+                  <div id="two" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                     <div class="accordion-body">
+                        Explore the hottest trending TV series everyone is talking about. From gripping crime stories to romantic dramas and thrilling fantasy worlds — stay up to date with the newest episodes and top-rated shows streaming this week.
+                     </div><!-- accordion-body -->
+                  </div><!-- accordion-collapse -->
+            </div><!-- accordion-item -->
+            <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingThree">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#three">
+                        Top TV Shows.
+                     </button>
+                  </h2>
+                  <div id="three" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                     <div class="accordion-body">
+                        Discover today’s most popular TV shows watched by millions. Whether you love late-night comedy, reality competitions, documentaries, or lifestyle programs — Night Show highlights the biggest and most engaging TV content available right now.
+                     </div><!-- accordion-body -->
+                  </div><!-- accordion-collapse -->
+            </div><!-- accordion-item -->
+         </div><!-- accordion -->
+      </div><!-- container -->
+      <hr>
+   </section><!-- section -->
+
+   <section class="section2">
+      <div class="container-fluid p-2" style="background: linear-gradient(to bottom, #d9d9d9, #7e7e7e); font-style: italic; color: #333">
+        <h3 class="fs-3 fw-bold text-capitalize text-center text-light" style="font-family: 'Times New Roman', Times, serif;">Search for a Movie or Series.</h3>
+      </div><!-- container -->
+      <div class="container-fluid p-3 section2-container" style="background: linear-gradient(to bottom, #d9d9d9, #8b8a8a); color: #333">
+         <span class="text-light fs-4">Search for Any Movie or Series</span> 
+         <span class="text-primary fs-4"><b>&nbsp; Press Here </b></span>
+         <br style="padding: 10;"><br>
+         <button type="button" class="btn btn-primary text-light copyBtn" data-bs-toggle="modal" data-bs-target="#SearchModal" >Search</button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel">Searching...</span>
+            <br>
+            <div class="modal fade" id="SearchModal" tabindex="-1" aria-labelledby="translateModalLabel" aria-hidden="true" style="display: none;">
+               <div class="modal-dialog mt-5">
+                  <div class="modal-content">
+                     <div class="modal-header border-bottom">
+                        <h4 class="modal-title text-dark">Search</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                     </div><!-- modal-header -->
+                     <div class="modal-body">Your search request has been submitted!</div>
+                     <div class="modal-footer">
+                        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                     </div><!-- modal-footer -->
+                  </div><!-- modal -->
+               </div><!-- modal-dialog -->
+            </div><!-- modal -->
+            <textarea class="rounded mt-3 p-3 w-100" style="height: 60px;" placeholder="Type the name of a movie, series, actor, or genre…"></textarea>
+      </div><!-- container -->
+      <hr>
+      <div class="container-fluid p-2" style="background: linear-gradient(to bottom, #d9d9d9, #7e7e7e); font-style: italic; color: #333">
+        <h3 class="fs-3 fw-bold text-capitalize text-center text-light" style="font-family: 'Times New Roman', Times, serif;">Request a Movie or Series.</h3>
+      </div><!-- container -->
+      <div class="container-fluid p-3" style="background: linear-gradient(to bottom, #d9d9d9, #8b8a8a); color: #333">
+         <span class="text-light fs-4">Request a Movie or Series</span> 
+         <span class="text-primary fs-4"><b>&nbsp; Press Here </b></span>
+         <br style="padding: 10;"><br>
+         <button type="button" class="btn btn-primary text-light copyBtn" data-bs-toggle="modal" data-bs-target="#RequestModal" >Send Request</button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel">Sending...</span>
+            <br>
+            <div class="modal fade" id="RequestModal" tabindex="-1" aria-labelledby="translateModalLabel" aria-hidden="true" style="display: none;">
+               <div class="modal-dialog mt-5">
+                  <div class="modal-content">
+                     <div class="modal-header border-bottom">
+                        <h4 class="modal-title text-dark">Request</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                     </div><!-- modal-header -->
+                     <div class="modal-body">Your request has been sent!</div>
+                     <div class="modal-footer">
+                        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                     </div><!-- modal-footer -->
+                  </div><!-- modal -->
+               </div><!-- modal-dialog -->
+            </div><!-- modal -->
+            <textarea class="rounded mt-3 p-3 w-100" style="height: 60px;" placeholder="Write the movie or series you want us to add…"></textarea>
+      </div><!-- container -->
+      <hr>
+      <div class="container-fluid p-2" style="background: linear-gradient(to bottom, #d9d9d9, #7e7e7e); font-style: italic; color: #333">
+        <h3 class="fs-3 fw-bold text-capitalize text-center text-light" style="font-family: 'Times New Roman', Times, serif;">Write a Review.</h3>
+      </div><!-- container -->
+      <div class="container-fluid p-3" style="background: linear-gradient(to bottom, #d9d9d9, #8b8a8a); color: #333">
+         <span class="text-light fs-4">Write Your Review</span> 
+         <span class="text-primary fs-4"><b>&nbsp; Press Here </b></span>
+         <br style="padding: 10;"><br>
+         <button type="button" class="btn btn-primary text-light copyBtn" data-bs-toggle="modal" data-bs-target="#ReviewSubmittedModal" >Submit Review</button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel">Submitting...</span>
+            <br>
+            <div class="modal fade" id="ReviewSubmittedModal" tabindex="-1" aria-labelledby="translateModalLabel" aria-hidden="true" style="display: none;">
+               <div class="modal-dialog mt-5">
+                  <div class="modal-content">
+                     <div class="modal-header border-bottom">
+                        <h4 class="modal-title text-dark">Review Submitted</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                     </div><!-- modal-header -->
+                     <div class="modal-body">Your review message has been submitted!</div>
+                     <div class="modal-footer">
+                        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                     </div><!-- modal-footer -->
+                  </div><!-- modal -->
+               </div><!-- modal-dialog -->
+            </div><!-- modal -->
+            <textarea class="rounded mt-3 p-3 w-100" style="height: 60px;" placeholder="Share your opinion about the movie or series…"></textarea>
+      </div><!-- container -->
+      <hr>
+   </section><!-- section -->
+
+   <section class="section3"> 
+      <div class="container-fluid img-container" style="background: url(Images/29afda221b2b13fe4a25b57e879cc5c2.jpg)fixed no-repeat center; background-size: cover; height: 48vh;  ">
+      </div><!-- img-container -->
+   </section><!-- section3 -->
+
+   <section class="section4">
+      <div class="container-fluid p-4 mt-5" style="background: linear-gradient(to bottom, #d9d9d9, #8b8a8a); color: #333">
+         <h4 class="text-center text-light" style="font-style: italic;">Tonight's Movie Picks - Feel the Night Vibes </h4>
+      </div><!-- container -->
+      <div class="container my-5">
+         <div class="row g-4 justify-content-center">
+            <div class="col-sm-4 col-10">
+               <div class="card h-100 product-card" style="box-shadow: 7px 7px 10px 3px rgba(150, 150, 150);">
+                  <div class="p-2 card-image ">
+                     <img src="Images/Inception (2010).jpg" alt="card-image" class="rounded" style="height: 250px; width: 100%;">
+                  </div><!-- card-image -->
+                  <div class="card-body">
+                     <h1 class="card-title text-capitalize fs-4 fw-bold" style="font-family: 'Times New Roman', Times, serif; color: slategray ;">Inception (2010)</h1>
+                     <div class="d-flex">
+                        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-4">Watch</a>
+                     </div><!-- d-flex -->
+                  </div><!-- card-body -->
+                  <p class="card-text mt-2 px-2 mb-2">A visually stunning and intellectually challenging sci-fi thriller that dives deep into the world of shared dreams. As layers of reality blur, a skilled team attempts an impossible mission where time bends, memories shape worlds, and one mistake can trap them forever.</p>
+               </div><!-- card -->
+            </div><!-- card -->
+            <div class="col-sm-4 col-10">
+               <div class="card h-100 product-card" style="box-shadow: 7px 7px 10px 3px rgba(150, 150, 150);">
+                  <div class="p-2 card-image">
+                     <img src="Images/The Godfather (1972).webp" alt="card-image" class="rounded" style="height: 250px; width: 100%;">
+                  </div><!-- card-image -->
+                  <div class="card-body">
+                     <h1 class="card-title text-capitalize fs-4 fw-bold" style="font-family: 'Times New Roman', Times, serif; color: slategray ;">The Godfather (1972)</h1>
+                     <div class="d-flex">
+                        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-4">Watch</a>
+                     </div><!-- d-flex -->
+                  </div><!-- card -->
+                  <p class="card-text mt-2 px-2 mb-2">A cinematic masterpiece that tells the gripping story of power, loyalty, and family within the world of organized crime. Rich in drama and unforgettable performances, this film defines what true storytelling in cinema looks like.</p>
+               </div><!-- card -->
+            </div><!-- card -->
+            <div class="col-sm-4 col-10">
+               <div class="card h-100 product-card" style="box-shadow: 7px 7px 10px 3px rgba(150, 150, 150);">
+                  <div class="p-2 card-image">
+                     <img src="Images/Interstellar (2014).jpg" alt="card-image" class="rounded" style="height: 250px; width: 100%;">
+                  </div><!-- card-image -->
+                  <div class="card-body">
+                     <h1 class="card-title text-capitalize fs-4 fw-bold" style="font-family: 'Times New Roman', Times, serif; color: slategray ;">Interstellar (2014)</h1>
+                     <div class="d-flex">
+                        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-4">Watch</a>
+                     </div><!-- d-flex -->
+                  </div><!-- card -->
+                  <p class="card-text mt-2 px-2 mb-2">A breathtaking space epic that combines real science with deep human emotion. As Earth faces extinction, astronauts travel beyond galaxies to save humanity, discovering that love, time, and sacrifice may be the strongest forces in the universe.</p>
+               </div><!-- card -->
+            </div><!-- col -->
+         </div><!-- row -->
+         <div class="row g-4 mt-4 justify-content-center">
+            <div class="col-sm-4 col-10">
+               <div class="card h-100 product-card" style="box-shadow: 7px 7px 10px 3px rgba(150, 150, 150);">
+                  <div class="p-2 card-image">
+                     <img src="Images/Joker (2019).avif" alt="card-image" class="rounded" style="height: 250px; width: 100%;">
+                  </div><!-- card-image -->
+                  <div class="card-body">
+                     <h1 class="card-title text-capitalize fs-4 fw-bold" style="font-family: 'Times New Roman', Times, serif; color: slategray ;">Joker (2019)</h1>
+                     <div class="d-flex">
+                        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-4">Watch</a>
+                     </div><!-- d-flex -->
+                  </div><!-- card -->
+                  <p class="card-text mt-2 px-2 mb-2">A haunting psychological drama that follows the slow and painful transformation of a broken man rejected by society. Dark, emotional, and disturbing, the film offers a powerful character study that challenges sympathy and morality.</p>
+               </div><!-- card -->
+            </div><!-- card -->
+            <div class="col-sm-4 col-10">
+               <div class="card h-100 product-card" style="box-shadow: 7px 7px 10px 3px rgba(150, 150, 150);">
+                  <div class="p-2 card-image">
+                     <img src="Images/The Matrix (1999).webp" alt="card-image" class="rounded" style="height: 250px; width: 100%;">
+                  </div><!-- card-image -->
+                  <div class="card-body">
+                     <h1 class="card-title text-capitalize fs-4 fw-bold" style="font-family: 'Times New Roman', Times, serif; color: slategray ;">The Matrix (1999)</h1>
+                     <div class="d-flex">
+                        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-4">Watch</a>
+                     </div><!-- d-flex -->
+                  </div><!-- card -->
+                  <p class="card-text mt-2 px-2 mb-2">A groundbreaking sci-fi classic that questions the nature of reality itself. With revolutionary visual effects and philosophical depth, the film explores freedom, control, and what it truly means to wake up from illusion.</p>
+               </div><!-- card -->
+            </div><!-- card -->
+            <div class="col-sm-4 col-10">
+               <div class="card h-100 product-card" style="box-shadow: 7px 7px 10px 3px rgba(150, 150, 150);">
+                  <div class="p-2 card-image">
+                     <img src="Images/Avatar (2009).webp" alt="card-image" class="rounded" style="height: 250px; width: 100%;">
+                  </div><!-- card-image -->
+                  <div class="card-body">
+                     <h1 class="card-title text-capitalize fs-4 fw-bold" style="font-family: 'Times New Roman', Times, serif; color: slategray ;">Avatar (2009)</h1>
+                     <div class="d-flex">
+                        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-4">Watch</a>
+                     </div><!-- d-flex -->
+                  </div><!-- card -->
+                  <p class="card-text mt-2 px-2 mb-2">A visually spectacular sci-fi adventure set on the breathtaking alien world of Pandora. The film blends action, emotion, and environmental themes while delivering one of the most immersive cinematic experiences ever created.</p>
+               </div><!-- card -->
+            </div><!-- col -->
+         </div><!-- row -->
+         <div class="row g-4 mt-4 justify-content-center">
+            <div class="col-sm-4 col-10 mb-5">
+               <div class="card h-100 product-card" style="box-shadow: 7px 7px 10px 3px rgba(150, 150, 150);">
+                  <div class="p-2 card-image">
+                     <img src="Images/Forrest Gump (1994).jpg" class="rounded" alt="card-image" style="height: 250px; width: 100%;">
+                  </div><!-- card-image -->
+                  <div class="card-body">
+                     <h1 class="card-title text-capitalize fs-4 fw-bold" style="font-family: 'Times New Roman', Times, serif; color: slategray ;">Forrest Gump (1994)</h1>
+                     <div class="d-flex">
+                        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-4">Watch</a>
+                     </div><!-- d-flex -->
+                  </div><!-- card -->
+                  <p class="card-text mt-2 px-2 mb-2">A touching and inspirational story that follows an innocent man through decades of historical events. Filled with warmth, humor, and heart, the film reminds us that kindness and perseverance can change lives.</p>
+               </div><!-- card -->
+            </div><!-- card -->
+            <div class="col-sm-4 col-10 mb-5">
+               <div class="card h-100 product-card" style="box-shadow: 7px 7px 10px 3px rgba(150, 150, 150);">
+                  <div class="p-2 card-image">
+                     <img src="Images/The Wolf of Wall Street (2013).jpg" class="rounded" alt="card-image" style="height: 250px; width: 100%;">
+                  </div><!-- card-image -->
+                  <div class="card-body">
+                     <h1 class="card-title text-capitalize fs-4 fw-bold" style="font-family: 'Times New Roman', Times, serif; color: slategray ;">The Wolf of Wall Street (2013)</h1>
+                     <div class="d-flex">
+                        <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-4">Watch</a>
+                     </div><!-- d-flex -->
+                  </div><!-- card -->
+                  <p class="card-text mt-2 px-2 mb-2">A fast-paced and outrageous story of ambition, excess, and corruption. Fueled by energy and dark humor, the film explores the rise and fall of a man who lived without limits in the world of finance.</p>
+               </div><!-- card -->
+            </div><!-- col -->
+         </div><!-- row -->
+      </div><!-- container -->
+   </section><!-- section4 -->
+
+   <section class="section5"> 
+      <div class="container-fluid img-container" style="background: url(Images/8d3a1a9e580baf5d69629ad3c9e82bec.jpg)fixed no-repeat center; background-size: cover; height: 48vh;  ">
+      </div><!-- img-container -->
+      <hr>
+   </section><!-- section5 -->
+
+   <section class="section6">
+      <div class="container-fluid py-4" style="background-color: rgba(164, 164, 164); ">
+         <h3 class="text-center text-light fs-3 fw-bold" style="font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">Why watch with us?</h3>
+      </div><!-- container -->
+      <div class="container px-5" style="margin-top: 80px;">
+         <div class="row justify-content-center g-4" >
+            <div class="col-lg-4 col-md-6 col-10 d-flex justify-content-center ">
+               <div class="card bg-dark text-light section6-card" style="height: 250px; width: 300px; border-radius: 20px;">
+                  <img src="Images/Popcorn bucket.webp" alt="card-background" style="border-radius: 20px; height: 100%; width: 100%;">
+                  <div class="card-img-overlay h-100  " style="background-color:rgba(21, 21, 21, 0.3); border-radius: 20px;">
+                     <h6 class="card-title text-light fs-6 fw-bold">Carefully Selected For You</h6>
+                     <p class="card-text" style="color: whitesmoke;">Night Show Picks</p>
+                     <img src="Images/Popcorn bucket.webp" alt="card-image" class="rounded-pill border border-2 border-dark postion-absolute" style="width:70px; height: 90px; bottom: 60px; left: 20px; object-fit: cover;">
+                     <div style="position: absolute; bottom: 5px; left: 20px;">
+                        <p class="mb-1 fw-semibold" style="font-size: 1rem;">Curated Movies</p>
+                        <p class="mb-0 fst-italic" style="font-size: 0.8rem;">Only the best and most popular films for night viewing</p>
+                     </div><!-- card-img-overlay -->
+                  </div><!-- card-img-overlay -->
+               </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-4 col-md-6 col-10 d-flex justify-content-center ">
+               <div class="card bg-dark text-light section6-card" style="height: 250px; width: 300px; border-radius: 20px;">
+                  <img src="Images/Cinema screen.avif" alt="card-background" style="border-radius: 20px; height: 100%; width: 100%;">
+                  <div class="card-img-overlay h-100  " style="background-color:rgba(21, 21, 21, 0.3); border-radius: 20px;">
+                     <h6 class="card-title text-light fs-6 fw-bold">Feel Every Scene</h6>
+                     <p class="card-text" style="color: whitesmoke;">Premium Quality</p>
+                     <img src="Images/projector icon..jpg" alt="card-image" class="rounded-pill border border-2 border-dark postion-absolute" style="width:70px; height: 90px; bottom: 60px; left: 20px; object-fit: cover;">
+                     <div style="position: absolute; bottom: 5px; left: 20px;">
+                        <p class="mb-1 fw-semibold" style="font-size: 1rem;">Cinematic Experience</p>
+                        <p class="mb-0 fst-italic" style="font-size: 0.8rem;">High-quality visuals and sound for true movie lovers</p>
+                     </div><!-- card-img-overlay -->
+                  </div><!-- card-img-overlay -->
+               </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-4 col-md-6 col-10 d-flex justify-content-center ">
+               <div class="card bg-dark text-light section6-card" style="height: 250px; width: 300px; border-radius: 20px;">
+                  <img src="Images/clock icon..webp" alt="card-background" style="border-radius: 20px; height: 100%; width: 100%;">
+                  <div class="card-img-overlay h-100  " style="background-color:rgba(21, 21, 21, 0.3); border-radius: 20px;">
+                     <h6 class="card-title text-light fs-6 fw-bold">Always Something New</h6>
+                     <p class="card-text" style="color: whitesmoke;">Updated Weekly</p>
+                     <img src="Images/clock icon..webp" alt="card-image" class="rounded-pill border border-2 border-dark postion-absolute" style="width:70px; height: 90px; bottom: 60px; left: 20px; object-fit: cover;">
+                     <div style="position: absolute; bottom: 5px; left: 20px;">
+                        <p class="mb-1 fw-semibold" style="font-size: 1rem;">Fresh Recommendations</p>
+                        <p class="mb-0 fst-italic" style="font-size: 0.8rem;">Discover new movies and trending favorites every week</p>
+                     </div><!-- card-img-overlay -->
+                  </div><!-- card-img-overlay -->
+               </div><!-- card -->
+            </div><!-- col -->
+         </div><!-- row -->
+      </div><!-- container -->
+   </section><!-- section6 -->
+
+   <section class="section7">
+      <h3 class="text-center fw-bold fs-2 fst-italic text-capitalize text-primary " style=" color: gray; margin-top: 120px; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;"> Awards & Events </h3>
+      <div class="container-md wider-container px-0 px-md-3" style="margin-top: 50px;">
+         <div class="card-events w-100 px-2" style="box-shadow: 7px 7px 10px 7px rgba(0, 0, 0, 0.4);">
+            <div class="row g-0 h-100">
+               <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                  <div class="special-image special-image1 min-vh-25 h-100"></div><!-- special-image -->
+               </div><!--  col -->
+               <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                  <div class="special-image special-image1"></div><!-- special-image -->
+               </div><!-- col -->
+               <div class="col-md-8 d-flex order-2 order-md-1">
+                  <div class="card-body my-auto ">
+                     <h5 class="card-title fw-bold fs-3 text-primary text-md-start my-3" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">The Academy Awards (Oscars)</h5>
+                     <p class="card-text border-bottom d-inline-block border-4 border-primary pb-2 fw-bold" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-size: 12px;">March 10, 2024 — Los Angeles, USA</p>
+                     <P class="card-text fs-6 d-none d-md-block">
+                        The Academy Awards, commonly known as the Oscars, represent the highest level of recognition in the global film industry.
+                        This prestigious event celebrates outstanding achievements in filmmaking, including acting, directing, screenplay writing, and technical excellence.
+                        Every year, the Oscars bring together legendary actors, rising stars, and influential filmmakers for a night filled with iconic moments, emotional speeches, and unforgettable cinematic history.
+                     </P>
+                     <P class="card-text d-md-none d-block" style="font-size: 13px;">
+                        The Academy Awards, commonly known as the Oscars, represent the highest level of recognition in the global film industry.
+                        This prestigious event celebrates outstanding achievements in filmmaking, including acting, directing, screenplay writing, and technical excellence.
+                        Every year, the Oscars bring together legendary actors, rising stars, and influential filmmakers for a night filled with iconic moments, emotional speeches, and unforgettable cinematic history.
+                     </P>
+                     <a href="#" class="btn btn-ditals btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        View Event Details
+                     </a>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        Award Winners
+                     </a>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        Red Carpet Moments
+                     </a>
+                  </div><!-- card-body -->
+               </div><!-- col -->
+            </div><!-- row -->
+         </div><!-- card -->
+         
+         <div class="card-events w-100 px-2" style="box-shadow: 7px 7px 10px 7px rgba(0, 0, 0, 0.4); margin-top: 50px;">
+            <div class="row g-0 h-100">
+               <div class="col-md-4  order-1 order-md-1  d-none d-md-block clip-slant2">
+                  <div class="special-image special-image2 min-vh-25 h-100"></div><!-- special-image -->
+               </div><!-- col -->
+               <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                  <div class="special-image special-image2"></div><!-- special-image -->
+               </div><!-- col -->
+               <div class="col-md-8 d-flex order-2 order-md-1">
+                  <div class="card-body my-auto ">
+                     <h5 class="card-title fw-bold fs-3 text-primary text-md-start my-3" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Cannes Film Festival</h5>
+                     <p class="card-text border-bottom d-inline-block border-4 border-primary pb-2 fw-bold" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-size: 12px;">May 14-25, 2024 — Cannes, France</p>
+                     <P class="card-text fs-6 d-none d-md-block"> 
+                        The Golden Globe Awards honor excellence in both motion pictures and television.
+                        Known for their unique blend of film and TV categories, the Golden Globes celebrate dramatic and comedic performances alike.
+                        The ceremony is also considered a major indicator of Oscar success and is widely followed by critics and
+                     </P>
+                     <P class="card-text d-md-none d-block" style="font-size: 13px;">
+                        The Golden Globe Awards honor excellence in both motion pictures and television.
+                        Known for their unique blend of film and TV categories, the Golden Globes celebrate dramatic and comedic performances alike.
+                        The ceremony is also considered a major indicator of Oscar success and is widely followed by critics and                     </P>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        View Event Details
+                     </a>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        Award Winners
+                     </a>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        Red Carpet Moments
+                     </a>
+                  </div><!-- card-body -->
+               </div><!-- col -->
+            </div><!-- row -->
+         </div><!-- card -->
+
+         <div class="card-events w-100 px-2" style="box-shadow: 7px 7px 10px 7px rgba(0, 0, 0, 0.4); margin-top: 50px;">
+            <div class="row g-0 h-100">
+               <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                  <div class="special-image special-image3 min-vh-25 h-100"></div><!-- special-image -->
+               </div><!-- col -->
+               <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                  <div class="special-image special-image3"></div>
+               </div><!-- col -->
+               <div class="col-md-8 d-flex order-2 order-md-1">
+                  <div class="card-body my-auto ">
+                     <h5 class="card-title fw-bold fs-3 text-primary text-md-start my-3" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Venice International Film Festival</h5>
+                     <p class="card-text border-bottom d-inline-block border-4 border-primary pb-2 fw-bold" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-size: 12px;">August 30 – September 9, 2023 — Venice, Italy</p>
+                     <P class="card-text fs-6 d-none d-md-block">
+                        The Venice Film Festival is the oldest film festival in history, founded in 1932.
+                        It is known for honoring artistic excellence and bold storytelling in cinema.
+                        The festival awards the prestigious Golden Lion and attracts world-renowned actors, directors, and film critics.
+                     </P>
+                     <P class="card-text d-md-none d-block" style="font-size: 13px;">
+                        The Venice Film Festival is the oldest film festival in history, founded in 1932.
+                        It is known for honoring artistic excellence and bold storytelling in cinema.
+                        The festival awards the prestigious Golden Lion and attracts world-renowned actors, directors, and film critics.
+                     </P>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        View Event Details
+                     </a>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        Award Winners
+                     </a>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        Red Carpet Moments
+                     </a>
+                  </div><!-- card-body -->
+               </div><!-- col -->
+            </div><!-- row -->
+         </div><!-- card -->
+         
+         <div class="card-events w-100 px-2" style="box-shadow: 7px 7px 10px 7px rgba(0, 0, 0, 0.4); margin-top: 50px;">
+            <div class="row g-0 h-100">
+               <div class="col-md-4  order-1 order-md-1  d-none d-md-block clip-slant2">
+                  <div class="special-image special-image4 min-vh-25 h-100"></div><!-- special-image -->
+               </div><!-- col -->
+               <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                  <div class="special-image special-image4"></div><!-- special-image -->
+               </div><!-- col -->
+               <div class="col-md-8 d-flex order-2 order-md-1">
+                  <div class="card-body my-auto ">
+                     <h5 class="card-title fw-bold fs-3 text-primary text-md-start my-3" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">BAFTA Film Awards</h5>
+                     <p class="card-text border-bottom d-inline-block border-4 border-primary pb-2 fw-bold" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-size: 12px;">February 18, 2024 — London, UK</p>
+                     <P class="card-text fs-6 d-none d-md-block"> 
+                        The British Academy Film Awards (BAFTA) celebrate the finest achievements in filmmaking in the United Kingdom and beyond.
+                        BAFTA is known for recognizing artistic quality, technical excellence, and powerful storytelling.
+                        The event plays a significant role in shaping international film recognition.
+                     </P>
+                     <P class="card-text d-md-none d-block" style="font-size: 13px;">
+                        The British Academy Film Awards (BAFTA) celebrate the finest achievements in filmmaking in the United Kingdom and beyond.
+                        BAFTA is known for recognizing artistic quality, technical excellence, and powerful storytelling.
+                        The event plays a significant role in shaping international film recognition.                    
+                     </P>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        View Event Details
+                     </a>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        Award Winners
+                     </a>
+                     <a href="#" class="btn btn-primary text-light d-inline-block ms-auto px-2 special-btn me-1 fs-6 my-2">
+                        Red Carpet Moments
+                     </a>
+                  </div><!-- card-body -->
+               </div><!-- col -->
+            </div><!-- row -->
+         </div><!-- card -->
+
+      </div><!-- container -->
+   </section><!-- section7 -->
+
+   <section class="section8">
+      <div class="container w-80" style="margin-top: 120px;">
+         <div class="row justify-content-center">
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+               <div class="card border-secondary section8-card1 " style="width: 10rem; box-shadow: 7px 7px 10px 7px rgba(0, 0, 0, 0.4); border-radius: 10px ; height: 180px;">
+                  <div class="card-body text-center">
+                     <h6 class="card-title fw-bold fs-5" style="font-family:'Times New Roman', Times, serif; color: slategray;">Subscrib Now</h6>
+                     <img src="Images/26.jpg" alt="social-icons" class="img-fluid" style="margin-top: -5px;">
+                     <br>
+                     <a href="https://web.whatsapp.com/" class="d-inline-block fw-bold">Go To Whatsapp</a>
+                  </div><!-- card-body -->
+               </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+               <div class="card border-secondary section8-card1 " style="width: 10rem; box-shadow: 7px 7px 10px 7px rgba(0, 0, 0, 0.4); border-radius: 10px ; height: 180px;">
+                  <div class="card-body text-center">
+                     <h6 class="card-title fw-bold fs-5" style="font-family:'Times New Roman', Times, serif; color: slategray;">Subscrib Now</h6>
+                     <img src="Images/facebook-logo-transparent-free-png.png" alt="social-icons" class="img-fluid" style="margin-top: -5px; height: 100px;">
+                     <br>
+                     <a href="https://www.facebook.com/" class="d-inline-block fw-bold">Go To Facebook</a>
+                  </div><!-- card-body -->
+               </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+               <div class="card border-secondary section8-card1 " style="width: 10rem; box-shadow: 7px 7px 10px 7px rgba(0, 0, 0, 0.4); border-radius: 10px ; height: 180px;">
+                  <div class="card-body text-center">
+                     <h6 class="card-title fw-bold fs-5" style="font-family:'Times New Roman', Times, serif; color: slategray;">Subscrib Now</h6>
+                     <img src="Images/27.jpg" alt="social-icons" class="img-fluid" style="margin-top: -5px; height: 100px;">
+                     <br>
+                     <a href="https://www.instagram.com/" class="d-inline-block fw-bold">Go To Instagram</a>
+                  </div><!-- card-body -->
+               </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+               <div class="card border-secondary section8-card1 " style="width: 10rem; box-shadow: 7px 7px 10px 7px rgba(0, 0, 0, 0.4); border-radius: 10px ; height: 180px;">
+                  <div class="card-body text-center">
+                     <h6 class="card-title fw-bold fs-5" style="font-family:'Times New Roman', Times, serif; color: slategray;">Subscrib Now</h6>
+                     <img src="Images/29.jpg" alt="social-icons" class="img-fluid" style="margin-top: -5px; height: 100px;">
+                     <br>
+                     <a href="https://www.twitter.com/" class="d-inline-block fw-bold">Go To Twitter</a>
+                  </div><!-- card-body -->
+               </div><!-- card -->
+            </div><!-- col -->
+         </div><!-- row -->
+      </div><!-- container -->
+   </section><!-- section8 -->
+
+   <footer class="section9">
+      <div class="container-fluid" style="background-color:#3f4142; margin-top: 100px ;">
+         <br>
+         <hr style="border-color: lightgray; ">
+         <div class="container py-3 d-none d-sm-block">
+            <div class="row text-center align-items-center mb-2">
+               <div class="col-sm-4">
+                  <img src="Images/night-show-neon-signs-style-text-free-vector.jpg" alt="cinema-logo" style="width: 100px;height: 100px;" >
+                  <div class="fs-5" style="color: whitesmoke; margin-top: 10px;">
+                     <b style="font-family: 'Times New Roman', Times, serif; ">Night Shows</b>
+                  </div><!-- col -->
+               </div><!-- col -->
+               <div class="col-sm-4">
+                  <img src="Images/Cinema & Events.png" alt="cinema-logo" style="width: 100px;height: 100px;">
+                  <div class="fs-5" style="color: whitesmoke; margin-top: 10px;">
+                     <b style="font-family: 'Times New Roman', Times, serif; ">Cinema & Events</b>
+                  </div><!-- col -->
+               </div><!--  col -->
+               <div class="col-sm-4">
+                  <img src="Images/What’s New.jpg" alt="cinema-logo" style="width: 100px;height: 100px;">
+                  <div class="fs-5" style="color: whitesmoke;; margin-top: 10px;">
+                     <b style="font-family: 'Times New Roman', Times, serif; ">What's New</b>
+                  </div><!-- col -->
+               </div><!--  col -->
+            </div><!-- row -->
+            <hr style="border-color: lightgray; ; margin: 8px 0;">
+            <div class="row text-center mt-2">
+               <div class="col-sm-4">
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> New Movies</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Exclusive Screenings</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Weekly Highlights</p>
+               </div><!-- col -->
+               <div class="col-sm-4">
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Cinema Shows</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Movie Premieres</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Special Events</p>
+               </div><!-- col -->
+               <div class="col-sm-4">
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> New Films</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Upcoming Events</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Now Playing</p>
+               </div><!-- col -->
+            </div><!-- row -->
+         </div><!-- container -->
+
+         <div class="container py-4 d-block d-sm-none">
+            <div class="row text-center  mb-3">
+               <div class="col-12">
+                  <img src="Images/night-show-neon-signs-style-text-free-vector.jpg" alt="cinema-logo" style="width: 100px;height: 100px;" >
+                  <div class="fs-5" style="color: whitesmoke; margin-top: 10px;">
+                     <b style="font-family: 'Times New Roman', Times, serif; ">Night Shows</b>
+                  </div><!-- col -->
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> New Movies</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Exclusive Screenings</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Weekly Highlights</p>
+                  <hr style="border-color: lightgray;">
+               </div><!-- col -->
+            </div><!-- row -->
+            <div class="row text-center  mb-3">
+               <div class="col-12">
+                  <img src="Images/Cinema & Events.png" alt="cinema-logo" style="width: 100px;height: 100px;">
+                  <div class="fs-5" style="color: whitesmoke; margin-top: 10px;">
+                     <b style="font-family: 'Times New Roman', Times, serif; ">Cinema & Events</b>
+                  </div><!-- col -->
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Cinema Shows</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Movie Premieres</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Special Events</p>
+                  <hr style="border-color: lightgray; ">
+               </div><!-- col -->
+            </div><!-- row -->
+            <div class="row text-center  mb-3">
+               <div class="col-12">
+                  <img src="Images/What’s New.jpg" alt="cinema-logo" style="width: 100px;height: 100px;">
+                  <div class="fs-5" style="color: whitesmoke; margin-top: 10px;">
+                     <b style="font-family: 'Times New Roman', Times, serif; ">What's New</b>
+                  </div><!-- col -->
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> New Films</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Upcoming Events</p>
+                  <p style="color: whitesmoke; margin: 2px 0; font-family: 'Times New Roman', Times, serif;"> Now Playing</p>
+               </div><!-- col -->
+            </div><!-- row -->
+         </div><!-- container -->
+         <hr style="margin: 10px 0; border-color: lightgray;">
+         <h5 class="text-center text-warning fs-6" style="margin: 0;">
+            <b style="font-family: 'Times New Roman', Times, serif;">&copy; 2026 Night Show. All Rights Reserved. <span>Designed by Abdelrahman Alaa</b>
+         </h5>
+         <br>
+      </div><!-- container -->
+   </footer><!-- section9 -->
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><!-- Bootstrap -->
+   <script  src="js/script.js"></script><!-- JavaScript -->
+</body>
+</html>
